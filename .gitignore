@@ -1,0 +1,12 @@
+# Programın kaydettiği alarm fotoğrafları
+cekilenler/
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+# Editör
+.vscode/
+.idea/
